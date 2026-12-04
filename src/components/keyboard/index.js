@@ -58,6 +58,8 @@ export default {
     document.addEventListener(
       'mousedown',
       e => {
+        // Keep keyboard input in this frame when embedded in the portal.
+        window.focus()
         if (e.preventDefault) {
           e.preventDefault()
         }
